@@ -1,7 +1,12 @@
-#Assignment 1 for Intro to Software Development
+\# GitHub and git
 
-##UNO start semester
+
+
+\##Assignment 1 for Intro to Software Development
+
+\###UNO start semester
 Fall 2024
 
-##Designation
+\###Designation
 Junior
+
